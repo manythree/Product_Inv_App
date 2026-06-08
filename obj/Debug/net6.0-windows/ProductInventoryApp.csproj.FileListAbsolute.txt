@@ -1,0 +1,14 @@
+C:\Users\rtihtih\Downloads\ProductInventoryApp\obj\Debug\net6.0-windows\ProductInventoryApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rtihtih\Downloads\ProductInventoryApp\obj\Debug\net6.0-windows\ProductInventoryApp.AssemblyInfoInputs.cache
+C:\Users\rtihtih\Downloads\ProductInventoryApp\obj\Debug\net6.0-windows\ProductInventoryApp.AssemblyInfo.cs
+C:\Users\rtihtih\Downloads\ProductInventoryApp\obj\Debug\net6.0-windows\ProductInventoryApp.csproj.CoreCompileInputs.cache
+C:\Users\rtihtih\Downloads\ProductInventoryApp\bin\Debug\net6.0-windows\ProductInventoryApp.exe
+C:\Users\rtihtih\Downloads\ProductInventoryApp\bin\Debug\net6.0-windows\ProductInventoryApp.deps.json
+C:\Users\rtihtih\Downloads\ProductInventoryApp\bin\Debug\net6.0-windows\ProductInventoryApp.runtimeconfig.json
+C:\Users\rtihtih\Downloads\ProductInventoryApp\bin\Debug\net6.0-windows\ProductInventoryApp.dll
+C:\Users\rtihtih\Downloads\ProductInventoryApp\bin\Debug\net6.0-windows\ProductInventoryApp.pdb
+C:\Users\rtihtih\Downloads\ProductInventoryApp\obj\Debug\net6.0-windows\ProductInventoryApp.dll
+C:\Users\rtihtih\Downloads\ProductInventoryApp\obj\Debug\net6.0-windows\refint\ProductInventoryApp.dll
+C:\Users\rtihtih\Downloads\ProductInventoryApp\obj\Debug\net6.0-windows\ProductInventoryApp.pdb
+C:\Users\rtihtih\Downloads\ProductInventoryApp\obj\Debug\net6.0-windows\ProductInventoryApp.genruntimeconfig.cache
+C:\Users\rtihtih\Downloads\ProductInventoryApp\obj\Debug\net6.0-windows\ref\ProductInventoryApp.dll
